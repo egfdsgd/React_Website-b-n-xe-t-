@@ -1,0 +1,45 @@
+.compare-body { padding:3rem 2rem 6rem; }
+.compare-table { border:1px solid var(--white-10); border-radius:4px; overflow:hidden; }
+.ct-row { display:grid; grid-template-columns:180px 1fr 1fr 1fr; border-bottom:1px solid var(--white-10); }
+.ct-row:last-child { border-bottom:none; }
+.ct-label { padding:1.2rem 1.5rem; font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--gray); display:flex; align-items:center; border-right:1px solid var(--white-10); background:rgba(255,255,255,0.02); }
+.header-row { border-bottom:2px solid rgba(201,168,76,0.2); }
+.ct-car-header { padding:1.5rem; border-right:1px solid var(--white-10); }
+.ct-car-header:last-child { border-right:none; }
+.cch-img-wrap { position:relative; height:140px; border-radius:3px; overflow:hidden; margin-bottom:1rem; }
+.cch-img-wrap img { width:100%; height:100%; object-fit:cover; }
+.cch-overlay { position:absolute; inset:0; background:linear-gradient(to bottom,transparent 50%,rgba(0,0,0,0.6) 100%); }
+.cch-brand { font-size:0.65rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold); margin-bottom:0.25rem; }
+.cch-name { font-family:var(--font-display); font-size:1rem; font-weight:700; margin-bottom:0.25rem; }
+.cch-price { font-size:0.85rem; color:var(--gold); font-weight:600; }
+.add-car-slot { width:100%; height:100%; min-height:240px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; border:2px dashed rgba(201,168,76,0.2); border-radius:3px; color:var(--gray); cursor:pointer; background:transparent; transition:all 0.2s; font-family:var(--font-body); }
+.add-car-slot:hover { border-color:var(--gold); color:var(--gold); background:rgba(201,168,76,0.05); }
+.acs-plus { font-size:2.5rem; line-height:1; font-weight:300; }
+.ct-cell { padding:1rem 1.5rem; font-size:0.88rem; color:var(--white-60); display:flex; align-items:center; border-right:1px solid var(--white-10); flex-direction:column; justify-content:center; text-align:center; gap:0.3rem; }
+.ct-cell:last-child { border-right:none; }
+.ct-cell.best { color:var(--gold); font-weight:700; background:rgba(201,168,76,0.05); }
+.price-cell { font-family:var(--font-display); font-size:1rem; font-weight:700; color:var(--white); }
+.price-cell.best { color:var(--gold); }
+.best-badge { font-size:0.65rem; background:var(--gold); color:var(--dark); padding:2px 8px; border-radius:2px; font-weight:700; letter-spacing:0.05em; }
+
+.picker-modal { position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:2000; display:flex; align-items:center; justify-content:center; padding:1rem; backdrop-filter:blur(4px); }
+.picker-inner { background:var(--dark-2); border:1px solid rgba(201,168,76,0.2); border-radius:6px; width:100%; max-width:800px; max-height:80vh; overflow:hidden; display:flex; flex-direction:column; }
+.picker-header { padding:1.5rem; border-bottom:1px solid var(--white-10); display:flex; justify-content:space-between; align-items:center; }
+.picker-header h3 { font-family:var(--font-display); }
+.picker-close { font-size:1.2rem; color:var(--gray); background:none; border:none; cursor:pointer; transition:color 0.2s; }
+.picker-close:hover { color:var(--white); }
+.picker-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:1rem; padding:1.5rem; overflow-y:auto; }
+.picker-car { position:relative; height:130px; border-radius:3px; overflow:hidden; cursor:pointer; border:2px solid transparent; transition:all 0.2s; }
+.picker-car:hover { border-color:var(--gold); }
+.picker-car img { width:100%; height:100%; object-fit:cover; }
+.pc-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.85),transparent); }
+.pc-info { position:absolute; bottom:10px; left:10px; }
+.pc-brand { font-size:0.6rem; color:var(--gold); letter-spacing:0.12em; text-transform:uppercase; }
+.pc-name { font-size:0.82rem; font-weight:600; color:var(--white); }
+.pc-price { font-size:0.75rem; color:var(--white-60); }
+
+.compare-empty { text-align:center; padding:4rem 0; }
+.compare-empty h3 { font-size:1.5rem; margin:1rem 0 0.5rem; }
+.compare-empty p { color:var(--gray); }
+
+@media(max-width:768px) { .ct-row { grid-template-columns:120px 1fr 1fr; } .ct-row .ct-car-header:nth-child(4), .ct-row .ct-cell:nth-child(4) { display:none; } }

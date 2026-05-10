@@ -1,0 +1,55 @@
+.finance-page {}
+.page-hero { position:relative; height:55vh; min-height:420px; display:flex; align-items:center; margin-top:-116px; }
+.ph-bg { position:absolute; inset:0; }
+.ph-bg img { width:100%; height:100%; object-fit:cover; }
+.ph-overlay { position:absolute; inset:0; background:linear-gradient(105deg,rgba(0,0,0,0.9)0%,rgba(0,0,0,0.5)100%); }
+.ph-content { position:relative; z-index:1; padding:0 2rem; }
+.ph-content p { color:var(--white-60); margin-top:1rem; font-size:1rem; }
+
+.calc-section { padding:5rem 2rem; }
+.calc-wrap { display:grid; grid-template-columns:1fr 380px; gap:4rem; align-items:start; }
+.calc-inputs { display:flex; flex-direction:column; gap:2rem; }
+.calc-field { display:flex; flex-direction:column; gap:0.75rem; }
+.cf-header { display:flex; justify-content:space-between; align-items:center; }
+.cf-header label { font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--gray); }
+.cf-val { font-weight:600; color:var(--gold); font-size:0.9rem; }
+.calc-field input[type=range] { width:100%; accent-color:var(--gold); height:4px; }
+.cf-range-labels { display:flex; justify-content:space-between; font-size:0.72rem; color:var(--gray); }
+
+.calc-result { background:var(--dark-3); border:1px solid rgba(201,168,76,0.3); border-radius:4px; padding:2rem; position:sticky; top:120px; }
+.cr-main { text-align:center; padding-bottom:1.5rem; border-bottom:1px solid var(--white-10); margin-bottom:1.5rem; }
+.cr-label { font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--gray); margin-bottom:0.75rem; }
+.cr-amount { font-family:var(--font-display); font-size:2.5rem; font-weight:900; color:var(--gold); }
+.cr-breakdown { display:flex; flex-direction:column; gap:0.75rem; margin-bottom:1.5rem; }
+.crb-item { display:flex; justify-content:space-between; font-size:0.85rem; color:var(--gray); }
+.crb-item span:last-child { color:var(--white); font-weight:500; }
+.crb-item.highlight span { color:var(--gold) !important; font-weight:600; }
+
+.packages-section { padding:5rem 2rem; }
+.packages-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; }
+.package-card { background:var(--dark-3); border:1px solid var(--white-10); border-radius:4px; padding:2rem; display:flex; flex-direction:column; gap:1rem; position:relative; transition:all 0.3s; }
+.package-card:hover { border-color:rgba(201,168,76,0.3); transform:translateY(-4px); }
+.package-card.featured { border-color:var(--gold); background:linear-gradient(135deg,var(--dark-3),#1e1a0e); }
+.pkg-badge { position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:var(--gold); color:var(--dark); font-size:0.65rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:4px 16px; border-radius:20px; white-space:nowrap; }
+.pkg-name { font-family:var(--font-display); font-size:1.1rem; }
+.pkg-rate { font-family:var(--font-display); font-size:3rem; font-weight:900; color:var(--gold); line-height:1; }
+.pkg-rate span { font-size:1rem; color:var(--gray); }
+.pkg-details { font-size:0.82rem; color:var(--gray); display:flex; flex-direction:column; gap:0.3rem; }
+.pkg-details strong { color:var(--white); }
+.pkg-perks { list-style:none; display:flex; flex-direction:column; gap:0.5rem; flex:1; }
+.pkg-perks li { font-size:0.82rem; color:var(--gray); display:flex; align-items:center; gap:0.5rem; }
+.perk-check { color:var(--gold); font-weight:700; }
+
+.banks-section { background:var(--dark-2); border-top:1px solid var(--white-10); padding:3rem 0; }
+.banks-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--white-10); }
+.bank-card { background:var(--dark-2); padding:2rem; text-align:center; }
+.bank-logo { font-size:2rem; display:block; margin-bottom:0.5rem; }
+.bank-name { font-weight:600; margin-bottom:0.25rem; font-size:0.9rem; }
+.bank-rate { font-size:0.8rem; color:var(--gold); }
+
+@media(max-width:900px) {
+  .calc-wrap { grid-template-columns:1fr; }
+  .calc-result { position:static; }
+  .packages-grid { grid-template-columns:1fr; }
+  .banks-grid { grid-template-columns:repeat(2,1fr); }
+}
